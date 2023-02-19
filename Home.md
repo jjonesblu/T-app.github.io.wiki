@@ -1,1 +1,1 @@
-Welcome to the T-app.github.io wiki!
+ciao, benvenuto/a nella mia wiki, qui io raggrupperò le miei idee ma soprattutto presenterò i nuovi aggiornamenti.
